@@ -3,12 +3,12 @@
 <head>
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1" />
-	<title>Mustafa Ibrahim | Security &amp; Network Measurement Research</title>
-	<meta name="description" content="Mustafa Ibrahim: graduate researcher at Old Dominion University working on Internet measurement, CDN infrastructure, AI security, and machine learning for intrusion detection." />
+	<title>Mustafa Ibrahim | Ph.D. Candidate, Networking &amp; Security</title>
+	<meta name="description" content="Mustafa Ibrahim is a Ph.D. candidate in Computer Science at Old Dominion University researching Internet measurement, DNS, CDNs, routing systems, and web security and privacy." />
 	<meta name="author" content="Mustafa Ibrahim" />
 	<meta property="og:type" content="profile" />
 	<meta property="og:title" content="Mustafa Ibrahim" />
-	<meta property="og:description" content="Graduate researcher in computer security, Internet measurement, and AI security." />
+	<meta property="og:description" content="Ph.D. candidate in Computer Science at Old Dominion University. Internet measurement, DNS, CDNs, and web security." />
 	<meta property="og:url" content="https://tafa-cmd.github.io/" />
 	<link rel="canonical" href="https://tafa-cmd.github.io/" />
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -21,7 +21,8 @@
 		"@type": "Person",
 		"name": "Mustafa Ibrahim",
 		"url": "https://tafa-cmd.github.io/",
-		"email": "mailto:tafa1030@gmail.com",
+		"email": "mailto:mibra004@odu.edu",
+		"jobTitle": "Ph.D. Candidate",
 		"affiliation": { "@type": "CollegeOrUniversity", "name": "Old Dominion University" },
 		"alumniOf": [
 			{ "@type": "CollegeOrUniversity", "name": "Old Dominion University" },
@@ -40,18 +41,18 @@
 
 	<aside class="sidebar">
 		<h1 class="name">Mustafa Ibrahim</h1>
-		<p class="role">Graduate Researcher<br />Computer Security &amp; Internet Measurement</p>
+		<p class="role">Ph.D. Candidate, Computer Science<br />Networking &amp; Security</p>
 		<p class="affiliation">Old Dominion University<br />Norfolk, Virginia, USA</p>
 
 		<ul class="links">
 			<li>
-				<a href="mailto:tafa1030@gmail.com">
+				<a href="mailto:mibra004@odu.edu">
 					<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4 7.3V17h16V7.3l-8 4.9zM4.9 7l7.1 4.3L19.1 7H4.9z"/></svg>
-					Email
+					mibra004@odu.edu
 				</a>
 			</li>
 			<li>
-				<a href="Mustafa_Ibrahim_CV-4.pdf">
+				<a href="Mustafa_Ibrahim_CV.pdf">
 					<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm8 1.5V8h4.5L14 3.5zM8 12v2h8v-2H8zm0 4v2h8v-2H8z"/></svg>
 					Curriculum Vitae
 				</a>
@@ -76,10 +77,12 @@
 
 		<nav class="toc" aria-label="Sections">
 			<a href="#about">About</a>
-			<a href="#interests">Research Interests</a>
 			<a href="#research">Research</a>
 			<a href="#education">Education</a>
 			<a href="#experience">Experience</a>
+			<a href="#teaching">Teaching</a>
+			<a href="#service">Service</a>
+			<a href="#honors">Honors</a>
 			<a href="#skills">Skills</a>
 		</nav>
 	</aside>
@@ -89,49 +92,38 @@
 		<section id="about">
 			<h2>About</h2>
 			<p>
-				I am a graduate researcher at <strong>Old Dominion University</strong> working at the
-				intersection of computer security, Internet measurement, and machine learning. My current
-				work uses large-scale active DNS measurement to map how content delivery networks (CDNs)
-				such as Akamai, Alibaba Cloud, and Netlify deploy infrastructure, including edge servers
-				hosted inside Internet service providers.
+				I am a Ph.D. candidate in Computer Science at <strong>Old Dominion University</strong>,
+				advised by <strong>Dr. Shuai Hao</strong>. My research is in networking and security,
+				with a focus on Internet measurement, routing systems, the Domain Name System (DNS),
+				content delivery networks (CDNs), and web security and privacy.
 			</p>
 			<p>
-				I am also interested in the security of AI systems, in particular whether provenance
-				mechanisms like LLM text watermarking hold up against realistic adversaries. I received
-				my B.S. in <strong>Computing Security</strong> from the Rochester Institute of Technology,
-				where I built a foundation in offensive security, network defense, and data analysis.
+				I build large-scale measurement systems to understand how Internet infrastructure is
+				actually deployed, and to uncover the security implications of those deployments. I hold an
+				M.S. in Data Science &amp; Analytics from ODU and a B.S. in Computing Security from the
+				Rochester Institute of Technology.
 			</p>
-		</section>
-
-		<section id="interests">
-			<h2>Research Interests</h2>
 			<ul class="tags">
 				<li>Internet measurement</li>
-				<li>CDN &amp; DNS infrastructure</li>
-				<li>Network security</li>
-				<li>AI / LLM security</li>
-				<li>ML for intrusion detection</li>
-				<li>Web application security</li>
+				<li>Routing systems</li>
+				<li>DNS</li>
+				<li>CDNs</li>
+				<li>Web security &amp; privacy</li>
 			</ul>
 		</section>
 
 		<section id="research">
-			<h2>Research</h2>
+			<h2>Research Projects</h2>
 
 			<article class="entry">
 				<header>
-					<h3>Mapping ISP-Hosted CDN Infrastructure through Distributed DNS Measurement</h3>
-					<span class="meta">Old Dominion University &middot; 2025&ndash;present</span>
+					<h3>Measuring and Characterizing Offnet-Hosting CDN Infrastructures at Scale</h3>
 				</header>
-				<p>
-					CDNs increasingly place edge caches inside access networks, but the scale and location of
-					these off-net deployments are hard to observe from outside. This project resolves CNAMEs of
-					CDN-hosted domains through tens of thousands of validated open DNS resolvers worldwide,
-					then geolocates and attributes the returned addresses by ASN to estimate each CDN's
-					city-level and network-level footprint. I built a high-throughput measurement pipeline
-					(hundreds of concurrent workers, adaptive timeouts, and coverage-driven resolver
-					expansion) and applied it to Akamai, Alibaba Cloud, and Netlify.
-				</p>
+				<ul class="bullets">
+					<li>Conduct Internet-scale measurements to classify CDNs hosted within ISPs and identify the security implications of CDN&ndash;ISP collaborations.</li>
+					<li>Perform traceroute-based inference and latency analysis (RTT, TTFB) to reveal CDN deployment patterns and network dependencies.</li>
+					<li>Analyze vulnerabilities and misconfigurations introduced by CDN&ndash;ISP hosting relationships, contributing to more secure Internet infrastructure design.</li>
+				</ul>
 				<p class="links-inline">
 					<a href="https://github.com/tafa-cmd/isp-hosted-cdn">Code</a>
 				</p>
@@ -139,45 +131,40 @@
 
 			<article class="entry">
 				<header>
-					<h3>How Robust Are LLM Watermarks? Evaluating Text Watermarking under Paraphrase Attacks</h3>
-					<span class="meta">CSGS Hackathon 2026 &middot; AI Security: Threat Analysis and Defensive Strategies</span>
+					<h3>Understanding the Overlooked Vulnerabilities of Sensitive Functions in Service Workers by LLM-empowered Approach</h3>
 				</header>
-				<p>
-					We implemented the KGW green-list watermarking scheme (Kirchenbauer et al., ICML 2023)
-					and evaluated it against a black-box adversary who uses a separate LLM to paraphrase
-					watermarked text. Across four attack types and six watermark configurations, we measured
-					how far paraphrasing pushes detection z-scores below threshold while preserving text
-					quality, and we proposed an ensemble detector that improves robustness.
-				</p>
-				<p class="links-inline">
-					<a href="https://github.com/tafa-cmd/e404">Code</a>
-				</p>
+				<ul class="bullets">
+					<li>Develop an LLM-driven framework for automated detection of Service Worker&ndash;based vulnerabilities in modern web applications.</li>
+					<li>Leverage large language models to reason about asynchronous execution and event handling behavior in JavaScript.</li>
+					<li>Discover and classify new attack surfaces related to script injection, caching abuse, and origin policy violations.</li>
+				</ul>
 			</article>
 
 			<article class="entry">
 				<header>
-					<h3>Dimensionality Reduction and Gradient Boosting for Network Intrusion Detection</h3>
-					<span class="meta">CIC-IDS2017 benchmark</span>
+					<h3>Identifying and Fingerprinting Exposed 3D Printers and their Security Implications</h3>
 				</header>
-				<p>
-					Applied principal component analysis to the CIC-IDS2017 flow features and trained
-					CatBoost classifiers to detect attack traffic, studying the trade-off between feature
-					compression and detection performance.
-				</p>
-				<p class="links-inline">
-					<a href="https://github.com/tafa-cmd/pca-catboost">Code</a>
-				</p>
+				<ul class="bullets">
+					<li>Design and deploy a large-scale scanning framework to identify publicly exposed 3D printers across the Internet.</li>
+					<li>Fingerprint firmware and network protocols to assess exposure levels and software vulnerabilities.</li>
+					<li>Evaluate device configuration practices and disclosure risks, providing insights into the security posture of Internet-connected manufacturing systems.</li>
+				</ul>
 			</article>
 
-			<h3 class="subhead">Selected Projects</h3>
+			<h3 class="subhead">Additional Projects</h3>
 			<ul class="compact">
 				<li>
-					<a href="https://github.com/tafa-cmd/SQLi-knife"><strong>SQLi-knife</strong></a>:
-					an engine that detects and exploits SQL injection vulnerabilities in web applications.
+					<a href="https://github.com/tafa-cmd/e404"><strong>How Robust Are LLM Watermarks?</strong></a>
+					(CSGS Hackathon 2026): evaluated the KGW green-list watermark (Kirchenbauer et al., ICML 2023)
+					against paraphrase attacks and proposed an ensemble detector.
 				</li>
 				<li>
-					<a href="https://github.com/tafa-cmd/Data-Analysis-of-the-UFO"><strong>Analysis of the National UFO Reporting Center data</strong></a>:
-					exploratory data analysis of a large public, crowd-sourced dataset in Python.
+					<a href="https://github.com/tafa-cmd/pca-catboost"><strong>PCA and CatBoost for CIC-IDS2017</strong></a>:
+					network intrusion detection with dimensionality reduction and gradient boosting.
+				</li>
+				<li>
+					<a href="https://github.com/tafa-cmd/SQLi-knife"><strong>SQLi-knife</strong></a>:
+					an engine that detects and exploits SQL injection vulnerabilities.
 				</li>
 			</ul>
 		</section>
@@ -187,7 +174,7 @@
 			<h2>Publications</h2>
 			<ol class="pubs">
 				<li>
-					<strong>M. Ibrahim</strong>, A. Coauthor, and B. Advisor.
+					<strong>M. Ibrahim</strong>, A. Coauthor, and S. Hao.
 					&ldquo;Paper Title.&rdquo; <em>Venue Name (ABBR)</em>, 2026.
 					<span class="links-inline"><a href="#">PDF</a> <a href="#">Code</a></span>
 				</li>
@@ -199,15 +186,25 @@
 			<h2>Education</h2>
 			<div class="row">
 				<div>
-					<h3>Graduate Studies</h3>
-					<p>Old Dominion University, Norfolk, Virginia, USA</p>
+					<h3>Ph.D., Computer Science</h3>
+					<p>Old Dominion University, Norfolk, VA</p>
+					<p class="detail">Advisor: Dr. Shuai Hao</p>
 				</div>
+				<span class="date">2022&ndash;2027 (expected)</span>
 			</div>
 			<div class="row">
 				<div>
-					<h3>B.S. in Computing Security</h3>
-					<p>Rochester Institute of Technology (Dubai campus), Dubai, UAE</p>
+					<h3>M.S., Data Science &amp; Analytics</h3>
+					<p>Old Dominion University, Norfolk, VA</p>
 				</div>
+				<span class="date">2021&ndash;2022</span>
+			</div>
+			<div class="row">
+				<div>
+					<h3>B.S., Computing Security</h3>
+					<p>Rochester Institute of Technology, Rochester, NY</p>
+				</div>
+				<span class="date">2016&ndash;2020</span>
 			</div>
 		</section>
 
@@ -215,43 +212,75 @@
 			<h2>Experience</h2>
 			<div class="row">
 				<div>
-					<h3>Technology Accountant, Management</h3>
-					<p>Mastercard, Dubai, UAE</p>
-					<p class="detail">Worked with cross-functional partners and vendors across payment processing, network infrastructure, and digital technology.</p>
+					<h3>Ph.D. Candidate, Research Assistant &amp; Teaching Assistant</h3>
+					<p>Department of Computer Science, Old Dominion University</p>
+					<p class="detail">Conduct research under the advisement of Dr. Shuai Hao.</p>
 				</div>
-				<span class="date">Jul&ndash;Sep 2019</span>
+				<span class="date">2022&ndash;present</span>
 			</div>
 			<div class="row">
 				<div>
-					<h3>IT Assistant</h3>
-					<p>Binghatti, Dubai, UAE</p>
-					<p class="detail">Resolved network and endpoint issues for employees, including remote support with ManageEngine.</p>
+					<h3>Data Scientist Intern</h3>
+					<p>CMA CGM, Norfolk, VA</p>
+					<p class="detail">Developed a sentiment analysis chatbot and data visualization dashboard that reduced data retrieval time by 70%.</p>
 				</div>
-				<span class="date">May&ndash;Aug 2018</span>
+				<span class="date">Jun&ndash;Aug 2024</span>
 			</div>
 			<div class="row">
 				<div>
-					<h3>Mobile Web Developer</h3>
-					<p>Morison Menon, Dubai, UAE</p>
-					<p class="detail">Built a mobile web application in HTML5, CSS, and JavaScript.</p>
+					<h3>IT Consultant</h3>
+					<p>Old Dominion University, Norfolk, VA</p>
+					<p class="detail">Managed HPC environments, deployed web servers, and implemented SLURM for distributed job scheduling.</p>
 				</div>
-				<span class="date">Dec 2015&ndash;Jan 2016</span>
+				<span class="date">Sep 2021&ndash;May 2022</span>
 			</div>
+		</section>
+
+		<section id="teaching">
+			<h2>Teaching</h2>
+			<p class="muted">Teaching Assistant, Department of Computer Science, Old Dominion University</p>
+			<dl class="skills">
+				<dt>Fall 2024 &ndash; present</dt>
+				<dd>Programming with Java</dd>
+				<dt>Spring 2024</dt>
+				<dd>Data Analytics &amp; Big Data</dd>
+				<dt>Fall 2023</dt>
+				<dd>Computers in Society</dd>
+				<dt>Spring 2023</dt>
+				<dd>Cybersecurity Fundamentals</dd>
+				<dt>Fall 2022</dt>
+				<dd>Data Structures &amp; Algorithms</dd>
+			</dl>
+		</section>
+
+		<section id="service">
+			<h2>Professional Activities</h2>
+			<h3 class="subhead first">External Paper Review</h3>
+			<dl class="skills">
+				<dt>Security</dt>
+				<dd>NDSS &rsquo;26; ACM CCS &rsquo;25; USENIX Security &rsquo;25; ACSAC &rsquo;25, &rsquo;24; EuroS&amp;P &rsquo;25; RAID &rsquo;23</dd>
+				<dt>Measurement &amp; networking</dt>
+				<dd>ACM IMC &rsquo;25, &rsquo;24; PAM &rsquo;26, &rsquo;25, &rsquo;24, &rsquo;23, &rsquo;22; IEEE/IFIP DSN &rsquo;25, &rsquo;24; IEEE CNS &rsquo;23, &rsquo;22</dd>
+			</dl>
+		</section>
+
+		<section id="honors">
+			<h2>Honors &amp; Certifications</h2>
+			<ul class="compact">
+				<li>Third Prize, GSGA Research Conference, Old Dominion University (April 2024)</li>
+				<li>Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate</li>
+			</ul>
 		</section>
 
 		<section id="skills">
 			<h2>Skills</h2>
 			<dl class="skills">
 				<dt>Programming</dt>
-				<dd>Python, C, Java, JavaScript, Bash, x86 Assembly</dd>
-				<dt>Research methods</dt>
-				<dd>Active DNS measurement, IP geolocation and ASN attribution, large-scale data analysis, ML experimentation</dd>
-				<dt>Machine learning</dt>
-				<dd>PyTorch, Hugging Face Transformers, scikit-learn, CatBoost, pandas, Jupyter</dd>
-				<dt>Security</dt>
-				<dd>Penetration testing, web application security, threat modeling</dd>
-				<dt>Languages</dt>
-				<dd>English, Arabic</dd>
+				<dd>Python, C, Java, SQL, Apache Hive, TensorFlow, OpenCV</dd>
+				<dt>Web &amp; scripting</dt>
+				<dd>HTML, CSS, JavaScript, TypeScript, Node.js, PHP, Bash</dd>
+				<dt>Systems</dt>
+				<dd>Linux, macOS, Windows, HPC (SLURM), IPv4/IPv6 routing</dd>
 			</dl>
 		</section>
 
