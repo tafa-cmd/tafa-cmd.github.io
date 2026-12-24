@@ -13,7 +13,7 @@
 	<link rel="canonical" href="https://tafa-cmd.github.io/" />
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet" />
 	<link rel="stylesheet" href="assets/css/style.css" />
 	<script type="application/ld+json">
 	{
@@ -37,78 +37,70 @@
 </head>
 <body>
 
-<div class="layout">
+<aside class="sidebar">
+	<a class="site-title" href="#home">Mustafa&rsquo;s<br />Homepage</a>
+	<nav id="nav" aria-label="Sections">
+		<a href="#home"><span class="ico" aria-hidden="true">🏠</span>Home</a>
+		<a href="#research"><span class="ico" aria-hidden="true">🔬</span>Research</a>
+		<a href="#education"><span class="ico" aria-hidden="true">🎓</span>Education</a>
+		<a href="#experience"><span class="ico" aria-hidden="true">💼</span>Experience</a>
+		<a href="#teaching"><span class="ico" aria-hidden="true">🧑‍🏫</span>Teaching</a>
+		<a href="#service"><span class="ico" aria-hidden="true">🏅</span>Service</a>
+		<a href="#skills"><span class="ico" aria-hidden="true">🛠️</span>Honors &amp; Skills</a>
+	</nav>
+</aside>
 
-	<aside class="sidebar">
-		<h1 class="name">Mustafa Ibrahim</h1>
-		<p class="role">Ph.D. Candidate, Computer Science<br />Networking &amp; Security</p>
-		<p class="affiliation">Old Dominion University<br />Norfolk, Virginia, USA</p>
+<div class="page">
 
-		<ul class="links">
-			<li>
-				<a href="mailto:mibra004@odu.edu">
-					<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4 7.3V17h16V7.3l-8 4.9zM4.9 7l7.1 4.3L19.1 7H4.9z"/></svg>
-					mibra004@odu.edu
-				</a>
-			</li>
-			<li>
-				<a href="Mustafa_Ibrahim_CV.pdf">
-					<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm8 1.5V8h4.5L14 3.5zM8 12v2h8v-2H8zm0 4v2h8v-2H8z"/></svg>
-					Curriculum Vitae
-				</a>
-			</li>
-			<li>
-				<a href="https://github.com/tafa-cmd">
-					<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
-					GitHub
-				</a>
-			</li>
-			<li>
-				<a href="https://www.linkedin.com/in/mustafa-ibrahim-a385ba12a/">
-					<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3V9.5zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5z"/></svg>
-					LinkedIn
-				</a>
-			</li>
-			<!-- Add once available:
-			<li><a href="https://scholar.google.com/citations?user=XXXX">Google Scholar</a></li>
-			<li><a href="https://orcid.org/0000-0000-0000-0000">ORCID</a></li>
+	<header class="hero" id="home">
+		<div class="wrap hero-inner">
+			<!-- To add a photo, place it at images/photo.jpg and uncomment:
+			<img class="photo" src="images/photo.jpg" alt="Portrait of Mustafa Ibrahim" />
 			-->
-		</ul>
+			<div class="hero-text">
+				<h1>Mustafa Ibrahim</h1>
+				<p class="title">Ph.D. Candidate, Computer Science</p>
+				<p>Department of Computer Science<br />Old Dominion University</p>
+				<p>Internet Measurement &middot; DNS &amp; CDNs &middot; Web Security</p>
+				<p>mibra004@odu.edu</p>
+				<p class="hero-links">
+					<a href="Mustafa_Ibrahim_CV.pdf">CV</a>
+					<span>|</span>
+					<a href="https://github.com/tafa-cmd">GitHub</a>
+					<span>|</span>
+					<a href="https://www.linkedin.com/in/mustafa-ibrahim-a385ba12a/">LinkedIn</a>
+					<span>|</span>
+					<a href="mailto:mibra004@odu.edu">Email</a>
+				</p>
+				<!-- Add once available:
+				<a href="https://scholar.google.com/citations?user=XXXX">Google Scholar</a>
+				<a href="https://orcid.org/0000-0000-0000-0000">ORCID</a>
+				-->
+			</div>
+		</div>
+	</header>
 
-		<nav class="toc" aria-label="Sections">
-			<a href="#about">About</a>
-			<a href="#research">Research</a>
-			<a href="#education">Education</a>
-			<a href="#experience">Experience</a>
-			<a href="#teaching">Teaching</a>
-			<a href="#service">Service</a>
-			<a href="#honors">Honors</a>
-			<a href="#skills">Skills</a>
-		</nav>
-	</aside>
+	<main class="wrap content">
 
-	<main class="content">
-
-		<section id="about">
-			<h2>About</h2>
+		<section id="profile">
+			<h2>Profile &amp; Research</h2>
 			<p>
-				I am a Ph.D. candidate in Computer Science at <strong>Old Dominion University</strong>,
-				advised by <strong>Dr. Shuai Hao</strong>. My research is in networking and security,
-				with a focus on Internet measurement, routing systems, the Domain Name System (DNS),
-				content delivery networks (CDNs), and web security and privacy.
+				I study how the Internet is built and how it can be attacked, using large-scale measurement
+				to understand the deployment of Internet infrastructure and the security implications of
+				those deployments.
 			</p>
 			<p>
-				I build large-scale measurement systems to understand how Internet infrastructure is
-				actually deployed, and to uncover the security implications of those deployments. I hold an
-				M.S. in Data Science &amp; Analytics from ODU and a B.S. in Computing Security from the
-				Rochester Institute of Technology.
+				I am a Ph.D. candidate in Computer Science at Old Dominion University, advised by
+				<strong>Dr. Shuai Hao</strong>. I received my M.S. in Data Science &amp; Analytics from ODU
+				(2022) and my B.S. in Computing Security from the Rochester Institute of Technology (2020).
 			</p>
-			<ul class="tags">
-				<li>Internet measurement</li>
-				<li>Routing systems</li>
-				<li>DNS</li>
-				<li>CDNs</li>
-				<li>Web security &amp; privacy</li>
+
+			<h3>Research Themes</h3>
+			<ul class="themes">
+				<li><strong>Internet Measurement &amp; CDN Infrastructure:</strong> Internet-scale measurements to classify CDNs hosted within ISPs and uncover the security implications of CDN&ndash;ISP collaborations.</li>
+				<li><strong>DNS &amp; Routing Systems:</strong> Traceroute-based inference and latency analysis (RTT, TTFB) to reveal deployment patterns and network dependencies.</li>
+				<li><strong>Web Security &amp; Privacy:</strong> LLM-empowered detection of Service Worker vulnerabilities and new attack surfaces in modern web applications.</li>
+				<li><strong>Security of Internet-Connected Devices:</strong> Scanning and fingerprinting of publicly exposed 3D printers to assess firmware and protocol exposure.</li>
 			</ul>
 		</section>
 
@@ -116,23 +108,17 @@
 			<h2>Research Projects</h2>
 
 			<article class="entry">
-				<header>
-					<h3>Measuring and Characterizing Offnet-Hosting CDN Infrastructures at Scale</h3>
-				</header>
+				<h3>Measuring and Characterizing Offnet-Hosting CDN Infrastructures at Scale</h3>
 				<ul class="bullets">
 					<li>Conduct Internet-scale measurements to classify CDNs hosted within ISPs and identify the security implications of CDN&ndash;ISP collaborations.</li>
 					<li>Perform traceroute-based inference and latency analysis (RTT, TTFB) to reveal CDN deployment patterns and network dependencies.</li>
 					<li>Analyze vulnerabilities and misconfigurations introduced by CDN&ndash;ISP hosting relationships, contributing to more secure Internet infrastructure design.</li>
 				</ul>
-				<p class="links-inline">
-					<a href="https://github.com/tafa-cmd/isp-hosted-cdn">Code</a>
-				</p>
+				<p class="links-inline"><a href="https://github.com/tafa-cmd/isp-hosted-cdn">Code</a></p>
 			</article>
 
 			<article class="entry">
-				<header>
-					<h3>Understanding the Overlooked Vulnerabilities of Sensitive Functions in Service Workers by LLM-empowered Approach</h3>
-				</header>
+				<h3>Understanding the Overlooked Vulnerabilities of Sensitive Functions in Service Workers by LLM-empowered Approach</h3>
 				<ul class="bullets">
 					<li>Develop an LLM-driven framework for automated detection of Service Worker&ndash;based vulnerabilities in modern web applications.</li>
 					<li>Leverage large language models to reason about asynchronous execution and event handling behavior in JavaScript.</li>
@@ -141,9 +127,7 @@
 			</article>
 
 			<article class="entry">
-				<header>
-					<h3>Identifying and Fingerprinting Exposed 3D Printers and their Security Implications</h3>
-				</header>
+				<h3>Identifying and Fingerprinting Exposed 3D Printers and their Security Implications</h3>
 				<ul class="bullets">
 					<li>Design and deploy a large-scale scanning framework to identify publicly exposed 3D printers across the Internet.</li>
 					<li>Fingerprint firmware and network protocols to assess exposure levels and software vulnerabilities.</li>
@@ -151,8 +135,8 @@
 				</ul>
 			</article>
 
-			<h3 class="subhead">Additional Projects</h3>
-			<ul class="compact">
+			<h3>Additional Projects</h3>
+			<ul class="bullets">
 				<li>
 					<a href="https://github.com/tafa-cmd/e404"><strong>How Robust Are LLM Watermarks?</strong></a>
 					(CSGS Hackathon 2026): evaluated the KGW green-list watermark (Kirchenbauer et al., ICML 2023)
@@ -167,10 +151,8 @@
 					an engine that detects and exploits SQL injection vulnerabilities.
 				</li>
 			</ul>
-		</section>
 
-		<!--
-		<section id="publications">
+			<!--
 			<h2>Publications</h2>
 			<ol class="pubs">
 				<li>
@@ -179,16 +161,15 @@
 					<span class="links-inline"><a href="#">PDF</a> <a href="#">Code</a></span>
 				</li>
 			</ol>
+			-->
 		</section>
-		-->
 
 		<section id="education">
 			<h2>Education</h2>
 			<div class="row">
 				<div>
 					<h3>Ph.D., Computer Science</h3>
-					<p>Old Dominion University, Norfolk, VA</p>
-					<p class="detail">Advisor: Dr. Shuai Hao</p>
+					<p>Old Dominion University, Norfolk, VA &middot; Advisor: Dr. Shuai Hao</p>
 				</div>
 				<span class="date">2022&ndash;2027 (expected)</span>
 			</div>
@@ -239,7 +220,7 @@
 		<section id="teaching">
 			<h2>Teaching</h2>
 			<p class="muted">Teaching Assistant, Department of Computer Science, Old Dominion University</p>
-			<dl class="skills">
+			<dl class="pairs">
 				<dt>Fall 2024 &ndash; present</dt>
 				<dd>Programming with Java</dd>
 				<dt>Spring 2024</dt>
@@ -254,9 +235,9 @@
 		</section>
 
 		<section id="service">
-			<h2>Professional Activities</h2>
-			<h3 class="subhead first">External Paper Review</h3>
-			<dl class="skills">
+			<h2>Service</h2>
+			<h3>External Paper Review</h3>
+			<dl class="pairs">
 				<dt>Security</dt>
 				<dd>NDSS &rsquo;26; ACM CCS &rsquo;25; USENIX Security &rsquo;25; ACSAC &rsquo;25, &rsquo;24; EuroS&amp;P &rsquo;25; RAID &rsquo;23</dd>
 				<dt>Measurement &amp; networking</dt>
@@ -264,17 +245,15 @@
 			</dl>
 		</section>
 
-		<section id="honors">
-			<h2>Honors &amp; Certifications</h2>
-			<ul class="compact">
+		<section id="skills">
+			<h2>Honors &amp; Skills</h2>
+			<h3>Honors &amp; Certifications</h3>
+			<ul class="bullets">
 				<li>Third Prize, GSGA Research Conference, Old Dominion University (April 2024)</li>
 				<li>Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate</li>
 			</ul>
-		</section>
-
-		<section id="skills">
-			<h2>Skills</h2>
-			<dl class="skills">
+			<h3>Skills</h3>
+			<dl class="pairs">
 				<dt>Programming</dt>
 				<dd>Python, C, Java, SQL, Apache Hive, TensorFlow, OpenCV</dd>
 				<dt>Web &amp; scripting</dt>
@@ -285,11 +264,31 @@
 		</section>
 
 	</main>
+
+	<footer class="footer">&copy; 2026 Mustafa Ibrahim</footer>
 </div>
 
-<footer class="footer">
-	&copy; 2026 Mustafa Ibrahim
-</footer>
+<script>
+	(function () {
+		var links = document.querySelectorAll('#nav a');
+		var map = {};
+		links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+		// "profile" shares the Home entry
+		map.profile = map.home;
+		var ids = Object.keys(map);
+		function update() {
+			var y = window.scrollY + 140, current = 'home';
+			ids.forEach(function (id) {
+				var el = document.getElementById(id);
+				if (el && el.offsetTop <= y) current = id;
+			});
+			links.forEach(function (a) { a.classList.remove('active'); });
+			if (map[current]) map[current].classList.add('active');
+		}
+		window.addEventListener('scroll', update, { passive: true });
+		update();
+	})();
+</script>
 
 </body>
 </html>
